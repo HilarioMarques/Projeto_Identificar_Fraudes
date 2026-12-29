@@ -1,6 +1,8 @@
 import matplotlib.pyplot as plt
 import seaborn as sns
 
+from xgboost import plot_importance  # reexportada para uso nos notebooks
+
 sns.set_theme(palette="bright")
 
 PALETTE = "coolwarm"
